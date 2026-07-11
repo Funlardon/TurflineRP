@@ -1,0 +1,23 @@
+/* Fullscreen background with subtle overlay for readable text */
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Arial,Helvetica,sans-serif}
+body{
+  background: url('https://raw.githubusercontent.com/Funlardon/TurflineRP/70927428a2bfff0d28d9fedfb49f49a4183fd6fe/bodybags2.png') center center / cover no-repeat fixed;
+  background-color:#000;
+}
+.overlay{
+  position:fixed; inset:0;
+  display:flex; align-items:flex-end; justify-content:center;
+  background: rgba(0,0,0,0.18); /* darken for contrast */
+  padding-bottom:5%;
+}
+.loader{
+  color:#fff; text-align:center;
+  text-shadow:0 2px 6px rgba(0,0,0,0.8);
+}
+.server-name{font-size:28px; font-weight:700; margin-bottom:6px}
+.loading-text{font-size:16px; opacity:0.95}
+@media (max-width:600px){
+  .server-name{font-size:20px}
+  .loading-text{font-size:14px}
+}
